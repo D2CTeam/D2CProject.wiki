@@ -1,12 +1,13 @@
-Person
-Name
-Address
-Phone
-Email
+**Person**
 
-Customer extends Person
-Spouse
-Type (Employee, Business, Residential, Teacher, Police, Fireman, etc.) for possible discount
++ Name
++ Address
++ Phone
++ Email
+
+**Customer **extends Person
++ Spouse
++ Type (Employee, Business, Residential, Teacher, Police, Fireman, etc.) for possible discount
 
 Employee extends Person
 Social security number
