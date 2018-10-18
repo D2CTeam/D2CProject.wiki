@@ -5,7 +5,7 @@ It would be great if someone else can take a look and add a few things here so w
 
 If we use the wiki for planning we can get rid of all the stuff in there currently and use it mostly for our code files.
 
-Please edit this wiki and let me know if you are both ok if I delete the word document.
+# **Please edit this wiki and let me know if you are both ok if I delete the word document.**
 
 
 
