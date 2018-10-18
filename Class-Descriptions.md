@@ -1,4 +1,4 @@
-**Person**
+****Person****
 
 + firstName
 + lastName
@@ -6,15 +6,15 @@
 + Email
 + Address
 
-**Customer **extends Person
-+ Spouse
-+ Type (Employee, Business, Residential, Teacher, Police, Fireman, etc.) for possible discount
-
-Employee extends Person
+**Employee **extends Person
  + employeeID
 Social security number
 Emergency Contact
 Employment Level (Rate of pay)
+
+**Customer **extends Person
++ Spouse
++ Type (Employee, Business, Residential, Teacher, Police, Fireman, etc.) for possible discount
 
 Jobs
 Customer
