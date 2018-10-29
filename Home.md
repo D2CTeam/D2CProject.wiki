@@ -1,11 +1,9 @@
+# D2C Landscape Company
 Welcome to the D2CProject wiki!
 
-This is where we should communicate about the layout, plans, etc. because GitHub really cannot track word documents.
-It would be great if someone else can take a look and add a few things here so we can see how it works.
-
-If we use the wiki for planning we can get rid of all the stuff in there currently and use it mostly for our code files.
-
-# **Please edit this wiki and let me know if you are both ok if I delete the word document.**
+This is where we will communicate about our final project for Java Academy
+We will be building a desktop application to manage a Landscaping Company.
+We will use GitHub to track versions and changes to our code, and manage the project.
 
 
 
