@@ -1,4 +1,4 @@
-**1. Enter client screen**
+**1. Enter client screen**  I will put the initial files into the repo.
 * retrieve file
 * search for name
 * add client if not there
