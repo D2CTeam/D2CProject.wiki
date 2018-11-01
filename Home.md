@@ -11,7 +11,7 @@ There is a nice youtube video that explains the features: [GitHubSchool](https:/
 Features: 
 * Issues track the work to be done
 * You can assign labels to use for sorting, etc.
-* Tasks and 
-* Milestones can help monitor where you are in the project
+* Tasks can be commented and assigned to individuals
+* Milestones can help keep track of deadlines
 
 
