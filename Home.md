@@ -8,8 +8,10 @@ We will use GitHub to track versions and changes to our code, and manage the pro
 We can use GitHub to manage this project.
 There is a nice youtube video that explains the features: [GitHubSchool](https://www.youtube.com/watch?v=6fByt0o4UYs&t=1216s)
 
-Features: Issues track the work to be done
-You can assign labels to use for sorting, etc.
-Tasks and Milestones can help monitor where you are in the project
+Features: 
+* Issues track the work to be done
+* You can assign labels to use for sorting, etc.
+* Tasks and 
+* Milestones can help monitor where you are in the project
 
 
