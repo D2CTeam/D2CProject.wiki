@@ -14,4 +14,8 @@ Features:
 * Tasks can be commented and assigned to individuals
 * Milestones can help keep track of deadlines
 
-
+A second view is the Project View:
+You can add columns and completely customize.
+A second youtube video [GitHub Projects](https://www.youtube.com/watch?v=rN4cMAGPRQ0)  (start around 7:45)
+explains how this works.
+ 
