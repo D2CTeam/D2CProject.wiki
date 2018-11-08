@@ -19,3 +19,7 @@ You can add columns and completely customize.
 A second youtube video [GitHub Projects](https://www.youtube.com/watch?v=rN4cMAGPRQ0)  (start around 7:45)
 explains how this works. Around 15:00 they talk about actually doing code review using this.
  
+We should agree on what kind of workflow we will follow:
+We can probably start with a [Github Centralized Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows)
+But at some point we may want to follow the [Branching workflow (Features)](https://www.atlassian.com/git/tutorials/comparing-workflows)
+
